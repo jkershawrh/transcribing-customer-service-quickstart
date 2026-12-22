@@ -1,0 +1,15 @@
+# Claim registry — public claims this repo may make, and their evidence.
+#
+# A claim without evidence is marketing. Each entry names the file that proves
+# it, or is marked unverified — and an unverified claim must never appear in
+# the README as if it were true (the grader checks).
+
+claims: []
+# Example shape:
+# - claim: The widget reduces latency by half.
+#   evidence: docs/evidence/2026-12-19-widget-baseline.md
+#   state: verified
+# - claim: The widget's accuracy is high.
+#   evidence: null
+#   state: unverified
+#   note: Do not quote accuracy until measured against the rubric.

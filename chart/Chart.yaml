@@ -1,0 +1,8 @@
+apiVersion: v2
+name: transcribing-customer-service
+description: "Transcribing customer service calls into text on cpu, running extract, classification, extraction — OpenAI-compatible proxy with observable headers and env-t..."
+type: application
+version: 0.1.0
+appVersion: "0.1.0"
+annotations:
+  learning_tracks: "route → price → prove"

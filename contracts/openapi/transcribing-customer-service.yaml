@@ -1,0 +1,15 @@
+openapi: 3.0.3
+info:
+  title: "Run it governed: policy-aware proxy for AI workloads"
+  version: 0.1.0
+  description: >
+    Describe the API this quickstart exposes. Keep it honest: declare the
+    response headers that make behavior observable, and the error shapes
+    callers will actually see.
+paths:
+  /healthz:
+    get:
+      summary: Liveness
+      responses:
+        "200":
+          description: OK

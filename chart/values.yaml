@@ -1,0 +1,7 @@
+replicaCount: 1
+image:
+  repository: ghcr.io/jkershawrh/placeholder
+  tag: latest
+inference_endpoint: "${inference_endpoint}"
+pricing_config: "${pricing_config}"
+retrieval_endpoint: "${retrieval_endpoint}"

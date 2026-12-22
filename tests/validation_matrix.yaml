@@ -1,0 +1,31 @@
+stages:
+  - stage: stage_0_contracts
+    description: The OpenAPI contract is loadable and honest
+    evidence:
+      - tests/contracts/test_openapi_compliance.py
+    state: red
+
+  - stage: stage_2_unit
+    description: Unit tests for the technique this quickstart teaches
+    evidence:
+      - tests/unit/test_placeholder.py
+    state: red
+
+  - stage: stage_3_integration
+    description: End-to-end flow validation without a cluster
+    evidence: []
+    state: red
+
+  - stage: stage_5_publication
+    description: README documents the env contract, states limits, and carries no credentials
+    evidence:
+      - tests/publication/test_readme.py
+    state: red
+
+  - stage: stage_4_benchmarks
+    description: >
+      Empty until a target-environment baseline is recorded; a performance
+      claim without a baseline is marketing.
+    evidence:
+      - tests/benchmark_rubric.yaml
+    state: red
